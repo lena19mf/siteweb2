@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Complicité – Maman & Moi</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Trebuchet MS", sans-serif;
+            background: #fdf5e6; /* Light peach/cream */
+            color: #6a4a2a; /* Dark brown */
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: linear-gradient(120deg, #1313a0ff, #10d2ebff); /* Warm orange/gold */
+            padding: 50px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.7em;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        /* --- MENU --- */
+        nav {
+            background: #10a9ebff; /* Darker orange */
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            padding: 14px 22px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05em;
+        }
+
+        nav a:hover {
+            background: #0c8fc7ff; /* Even darker orange */
+        }
+
+        /* --- SECTIONS --- */
+        section {
+            display: none;
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+            animation: fadeIn 0.5s;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* --- IMAGES --- */
+        .gallery img {
+            width: 30%;
+            margin: 1.5%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #0c1fc7ff; /* Dark orange */
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+
+        window.onload = () => showSection("accueil");
+    </script>
+
+</head>
+<body>
+
+<header>
+    <h1>Ma Maman, Ma Meilleure Amie</h1>
+    <p>Un lien unique, une amitié précieuse</p>
+</header>
+
+<nav>
+    <a href="#" onclick="showSection('accueil')">Accueil</a>
+    <a href="#" onclick="showSection('enfance')">Mes Premiers Souvenirs</a>
+    <a href="#" onclick="showSection('confidences')">Nos Confidences</a>
+    <a href="#" onclick="showSection('aventures')">Nos Aventures</a>
+    <a href="#" onclick="showSection('maman')">Ma Maman</a>
+</nav>
+
+<section id="accueil">
+    <h2>Bienvenue</h2>
+    <p>
+        Voici notre histoire… celle d'une relation mère-fille qui a transcendé les liens familiaux
+        pour devenir une amitié des plus chères. J'ai suivi ses passions, les chiens, le mordant.
+        <br><br>
+        Depuis toujours,ma confidente, ma complice. Plus qu'une mère, tu es ma meilleure amie.
+        <br><br>
+        Je suis tellement reconnaissante d'avoir ce lien si spécial avec toi. Je vois mes copines en froid avec leur mère, mais nous jamais.
+    </p>
+</section>
+
+<section id="enfance">
+    <h2>Mes Premiers Souvenirs</h2>
+    <p>
+        Je me souviens de tes histoires avant de dormir, ou je te demendais de me donner une idée de reve, pour pas que je fasse de cauchemars.
+        <br><br>
+        Chaque souvenir de mon enfance est teinté de ta présence rassurante, de ton rire, et de ton amour inconditionnel.
+        <br><br>
+       
+    </p>
+</section>
+
+<section id="confidences">
+    <h2>Nos Confidences</h2>
+    <p>
+        Il n'y a personne d'autre à qui je peux tout dire, absolument tout. Mes joies, mes peines,
+        mes doutes les plus profonds… tu es toujours là pour écouter sans juger.
+        <br><br>
+        Nos longues conversations autours de sujets aleatoire sont mes moments préférés.
+        C'est dans ces échanges que notre amitié prend tout son sens.
+        <br><br>
+        Tu as toujours les bons mots, le bon conseil, et surtout, cette capacité à me faire rire même dans les moments difficiles.
+    </p>
+</section>
+
+<section id="aventures">
+    <h2>Nos Aventures</h2>
+    <p>
+        Que ce soient nos sorties improvisées, nos week-ends avec des jeux de societés, ou simplement nos après-midis
+        à refaire le monde, chaque moment passé avec toi est une aventure.
+        <br><br>
+        On a créé tellement de souvenirs ensemble, des fous rires mémorables aux défis relevés côte à côte.
+        <br><br>
+        Chaque nouvelle expérience avec toi renforce encore plus notre lien et je chéris chacun de ces instants.
+    </p>
+</section>
+
+<section id="maman">
+    <h2>Ma Maman</h2>
+    <p>
+        Maman, tu es la femme la plus forte, la plus bienveillante et la plus inspirante que je connaisse.
+        <br>
+        Ta générosité, ta patience et ton amour sont sans limites. Tu m'as appris tout ce que je sais
+        sur la vie, sur l'amour, et sur la façon d'être une bonne personne.
+        <br><br>
+        Tu es mon modèle, ma confidente, et ma meilleure amie. Je ne pourrais pas imaginer ma vie sans toi.
+        <br><br>
+        Je suis tellement fière d'être ta fille et je t'aime plus que tout.
+        <br><br>
+        Merci d'être toi. Merci d'être ma maman, ma meilleure amie.
+        PS: oui c'est moi j'ai fais ce site pour toi. Léna 
+    </p>
+</section>
+
+<footer>
+    © 2025 – Maman et Moi, un lien pour toujours
+</footer>
+
+</body>
+</html>
+```http://googleusercontent.com/image_generation_content/0
